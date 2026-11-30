@@ -1,0 +1,4 @@
+Processing Method,Average Latency
+local_latency,40.020204248204585
+edge_latency,19.04864312961853
+cloud_latency,25.201724906994464
